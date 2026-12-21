@@ -1416,7 +1416,7 @@ const outfitData = {
     "old-money-elegant-look": {
         title: "Old Money Elegant Look",
         category: "OLD MONEY",
-        image: "../images/styles/old money/mens old money elegant look.jpg",
+        image: "../images/styles/old money/old money elegant look.jpg",
         description: "A polished outfit inspired by traditional classic menswear. It combines tailored clothing, refined accessories and neutral colours for a sophisticated appearance.",
         clothing: [
             "Crisp button-down shirt",
