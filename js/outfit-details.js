@@ -1153,7 +1153,7 @@ const outfitData = {
     "denim-jacket-outfit": {
         title: "Denim Jacket Outfit",
         category: "MILD",
-        image: "../images/weather/mild/denim jacket outfit.webp",
+        image: "../images/weather/mild/denim jacket outfit.jpeg",
         description: "A casual men's outfit featuring a denim jacket, creating a relaxed appearance for comfortable mild weather.",
         clothing: [
             "Denim jacket",
