@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Season | Threadoria Collective</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <div class="container-fluid header-container">
+
+            <a href="../index.html" class="logo d-flex align-items-center">
+
+                <img src="../icon/icon.png" alt="Threadoria Logo">
+
+                <div class="logo-text">
+                    <span class="brand-name">Threadoria</span>
+                    <span class="brand-tagline">Style has no borders</span>
+                </div>
+
+            </a>
+
+            <nav class="navbar navbar-expand-lg navbar-light p-0">
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+
+                    <ul class="navbar-nav">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="occasions.html">Occasions</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="season.html">Season</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="weather.html">Weather</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="styles.html">Style</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="world-styles.html">World Style</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="style-tips.html">Style Tips</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallery.html">Gallery</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../about.html">About</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../contact.html">Contact</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </nav>
+
+
+            <!-- SEARCH BAR -->
+            <div class="col-12 col-lg-3 order-2 order-lg-3">
+
+                <form class="search-box d-flex" id="searchForm">
+
+                    <input type="search" id="searchInput" class="form-control"
+                        placeholder="Search for styles, outfits..." aria-label="Search">
+
+                    <button type="submit" aria-label="Search">
+                        <i class="bi bi-search"></i>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- SEASON BANNER -->
+    <section class="season-banner">
+
+        <div class="season-banner-content">
+
+            <span>STYLE THROUGH EVERY SEASON</span>
+
+            <h1>Dress for Every Season</h1>
+
+            <p>
+                Discover outfit inspiration for every season,
+                from fresh spring days to cosy winter moments.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SEASON INTRODUCTION -->
+    <section class="season-intro section-padding">
+
+        <div class="container text-center">
+
+            <span class="section-label">EXPLORE THE SEASONS</span>
+
+            <h2>Style for Every Season</h2>
+
+            <p>
+                Every season brings a new opportunity to express
+                your personal style. Explore outfit inspiration
+                for spring, summer, autumn and winter.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SEASON GALLERY -->
+    <section class="season-gallery">
+
+        <div class="container">
+
+
+            <!-- GENDER FILTER -->
+            <div class="season-filter text-center">
+
+                <h3>Explore Seasonal Looks</h3>
+
+                <p>Choose your preferred collection.</p>
+
+                <div class="season-gender-buttons">
+
+                    <button class="season-gender-btn active" data-bs-gender="all">
+                        All
+                    </button>
+
+                    <button class="season-gender-btn" data-bs-gender="women">
+                        Women
+                    </button>
+
+                    <button class="season-gender-btn" data-bs-gender="men">
+                        Men
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- SEASON OUTFIT CARDS -->
+            <div class="row" id="seasonGrid">
+
+
+                <!-- AUTUMN COLLECTION -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="women">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/autumn/autumn city look.webp" alt="Women's autumn city outfit">
+
+                        <div class="season-card-content">
+
+                            <span>AUTUMN</span>
+
+                            <h4>Autumn City Look</h4>
+
+                            <p>
+                                Explore stylish outfit inspiration
+                                for enjoying the city during autumn.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="women">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/autumn/countryside escape.webp"
+                            alt="Women's countryside autumn outfit">
+
+                        <div class="season-card-content">
+
+                            <span>AUTUMN</span>
+
+                            <h4>Countryside Escape</h4>
+
+                            <p>
+                                Discover relaxed outfit ideas
+                                for a peaceful autumn countryside escape.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="men">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/autumn/autumn layers.jpeg" alt="Men's autumn layered outfit">
+
+                        <div class="season-card-content">
+
+                            <span>AUTUMN</span>
+
+                            <h4>Autumn Layers</h4>
+
+                            <p>
+                                Combine comfortable layers
+                                for a stylish autumn appearance.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="men">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/autumn/autumn weekend.jpeg" alt="Men's autumn weekend outfit">
+
+                        <div class="season-card-content">
+
+                            <span>AUTUMN</span>
+
+                            <h4>Autumn Weekend</h4>
+
+                            <p>
+                                Discover casual outfit inspiration
+                                for relaxed autumn weekends.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SPRING COLLECTION -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="women">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/spring/spring brunch.webp" alt="Women's spring brunch outfit">
+
+                        <div class="season-card-content">
+
+                            <span>SPRING</span>
+
+                            <h4>Spring Brunch</h4>
+
+                            <p>
+                                Fresh and elegant outfit inspiration
+                                for a lovely spring brunch.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="women">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/spring/spring outing.webp" alt="Women's spring outing outfit">
+
+                        <div class="season-card-content">
+
+                            <span>SPRING</span>
+
+                            <h4>Spring Outing</h4>
+
+                            <p>
+                                Explore light and stylish outfits
+                                for enjoying spring days outdoors.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="women">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/spring/spring picnic.webp" alt="Women's spring picnic outfit">
+
+                        <div class="season-card-content">
+
+                            <span>SPRING</span>
+
+                            <h4>Spring Picnic</h4>
+
+                            <p>
+                                Discover comfortable and fresh looks
+                                for a relaxing spring picnic.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="men">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/spring/garden party.jpeg" alt="Men's spring garden party outfit">
+
+                        <div class="season-card-content">
+
+                            <span>SPRING</span>
+
+                            <h4>Garden Party</h4>
+
+                            <p>
+                                Find refined outfit inspiration
+                                for spring garden gatherings.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="men">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/spring/spring evening.jpeg" alt="Men's spring evening outfit">
+
+                        <div class="season-card-content">
+
+                            <span>SPRING</span>
+
+                            <h4>Spring Evening</h4>
+
+                            <p>
+                                Explore smart and comfortable outfits
+                                for pleasant spring evenings.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="men">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/spring/spring city look.jpeg" alt="Men's spring city outfit">
+
+                        <div class="season-card-content">
+
+                            <span>SPRING</span>
+
+                            <h4>Spring City Look</h4>
+
+                            <p>
+                                Discover modern outfit ideas
+                                for exploring the city in spring.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SUMMER COLLECTION -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="women">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/summer/beach days.webp" alt="Women's summer beach outfit">
+
+                        <div class="season-card-content">
+
+                            <span>SUMMER</span>
+
+                            <h4>Beach Days</h4>
+
+                            <p>
+                                Explore light and relaxed outfit
+                                inspiration for sunny beach days.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="women">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/summer/summer holiday.webp" alt="Women's summer holiday outfit">
+
+                        <div class="season-card-content">
+
+                            <span>SUMMER</span>
+
+                            <h4>Summer Holiday</h4>
+
+                            <p>
+                                Discover stylish and comfortable
+                                looks for your summer getaway.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="women">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/summer/poolside look.webp" alt="Women's poolside summer outfit">
+
+                        <div class="season-card-content">
+
+                            <span>SUMMER</span>
+
+                            <h4>Poolside Look</h4>
+
+                            <p>
+                                Find effortless outfit inspiration
+                                for relaxing beside the pool.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="men">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/summer/outdoor brunch.jpeg" alt="Men's outdoor summer brunch outfit">
+
+                        <div class="season-card-content">
+
+                            <span>SUMMER</span>
+
+                            <h4>Outdoor Brunch</h4>
+
+                            <p>
+                                Discover fresh and comfortable
+                                looks for outdoor summer brunches.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="men">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/summer/summer evening.jpeg" alt="Men's summer evening outfit">
+
+                        <div class="season-card-content">
+
+                            <span>SUMMER</span>
+
+                            <h4>Summer Evening</h4>
+
+                            <p>
+                                Explore relaxed and polished outfits
+                                for warm summer evenings.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- WINTER COLLECTION -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="women">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/winter/cozy indoor look.webp"
+                            alt="Women's cosy winter indoor outfit">
+
+                        <div class="season-card-content">
+
+                            <span>WINTER</span>
+
+                            <h4>Cozy Indoor Look</h4>
+
+                            <p>
+                                Discover warm and comfortable
+                                outfit ideas for relaxing indoors.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="women">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/winter/winter evening.webp" alt="Women's winter evening outfit">
+
+                        <div class="season-card-content">
+
+                            <span>WINTER</span>
+
+                            <h4>Winter Evening</h4>
+
+                            <p>
+                                Explore elegant and cosy outfits
+                                for chilly winter evenings.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="men">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/winter/winter city look.jpeg" alt="Men's winter city outfit">
+
+                        <div class="season-card-content">
+
+                            <span>WINTER</span>
+
+                            <h4>Winter City Look</h4>
+
+                            <p>
+                                Discover stylish layered outfits
+                                for exploring the city in winter.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="men">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/winter/winter holiday.jpeg" alt="Men's winter holiday outfit">
+
+                        <div class="season-card-content">
+
+                            <span>WINTER</span>
+
+                            <h4>Winter Holiday</h4>
+
+                            <p>
+                                Find comfortable and practical
+                                outfit inspiration for winter holidays.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 season-item" data-bs-gender="men">
+
+                    <div class="season-card">
+
+                        <img src="../images/season/winter/winter layers.jpeg" alt="Men's winter layered outfit">
+
+                        <div class="season-card-content">
+
+                            <span>WINTER</span>
+
+                            <h4>Winter Layers</h4>
+
+                            <p>
+                                Combine warm layers to create
+                                a comfortable winter appearance.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- SEASON PAGINATION -->
+            <div class="season-pagination text-center" id="seasonPagination">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="row">
+
+
+                <!-- BRAND -->
+
+                <div class="col-lg-3 col-md-6 footer-column">
+
+                    <div class="footer-brand">
+
+                        <img src="../icon/icon.png" alt="Threadoria Logo">
+
+                        <h4>Threadoria Collective</h4>
+
+                    </div>
+
+                    <p>
+                        Discover inspiration, explore fashion and
+                        express your personal style with Threadoria.
+                    </p>
+
+                </div>
+
+
+                <!-- QUICK LINKS -->
+
+                <div class="col-lg-3 col-md-6 footer-links">
+
+                    <h4>Quick Links</h4>
+
+                    <a href="../index.html">Home</a>
+                    <a href="occasions.html">Occasions</a>
+                    <a href="season.html">Season</a>
+                    <a href="weather.html">Weather</a>
+                    <a href="styles.html">Style</a>
+                    <a href="world-styles.html">World Style</a>
+                    <a href="style-tips.html">Style Tips</a>
+                    <a href="../about.html">About</a>
+                    <a href="gallery.html">Gallery</a>
+
+                </div>
+
+
+                <!-- SUPPORT -->
+
+                <div class="col-lg-3 col-md-6 footer-links">
+
+                    <h4>Support</h4>
+
+                    <a href="../contact.html">Contact Us</a>
+
+                </div>
+
+
+                <!-- NEWSLETTER -->
+
+                <div class="col-lg-3 col-md-6 footer-column newsletter">
+
+                    <h4>Join Our Style Community</h4>
+
+                    <p>Subscribe to get outfit updates.</p>
+
+                    <form id="newsletterForm">
+
+                        <input type="email" id="newsletterEmail" placeholder="Your email address" required>
+
+                        <button type="submit">Subscribe</button>
+
+                    </form>
+
+                    <p id="newsletterMessage"></p>
+
+                </div>
+
+            </div>
+
+
+            <!-- COPYRIGHT -->
+
+            <div class="copyright text-center">
+
+                <p>&copy; 2026 Threadoria Collective. All rights reserved.</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Style | Threadoria Collective</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <div class="container-fluid header-container">
+
+            <a href="../index.html" class="logo d-flex align-items-center">
+
+                <img src="../icon/icon.png" alt="Threadoria Logo">
+
+                <div class="logo-text">
+                    <span class="brand-name">Threadoria</span>
+                    <span class="brand-tagline">Style has no borders</span>
+                </div>
+
+            </a>
+
+            <nav class="navbar navbar-expand-lg navbar-light p-0">
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+
+                    <ul class="navbar-nav">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="occasions.html">Occasions</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="season.html">Season</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="weather.html">Weather</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="styles.html">Style</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="world-styles.html">World Style</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="style-tips.html">Style Tips</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallery.html">Gallery</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../about.html">About</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../contact.html">Contact</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </nav>
+
+
+            <!-- SEARCH BAR -->
+            <div class="col-12 col-lg-3 order-2 order-lg-3">
+
+                <form class="search-box d-flex" id="searchForm">
+
+                    <input type="search" id="searchInput" class="form-control"
+                        placeholder="Search for styles, outfits..." aria-label="Search">
+
+                    <button type="submit" aria-label="Search">
+                        <i class="bi bi-search"></i>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- World Style Banner -->
+    <section class="world-styles-banner">
+        <div class="world-styles-banner-content">
+            <span>EXPLORE FASHION AROUND THE WORLD</span>
+            <h1>World Style</h1>
+            <p>Discover traditional clothing and cultural fashion from different parts of the world.</p>
+        </div>
+    </section>
+
+
+    <!-- Introduction -->
+    <section class="world-styles-intro section-padding">
+        <div class="container">
+            <span class="section-label">FASHION WITHOUT BORDERS</span>
+            <h2>Explore Global Fashion</h2>
+            <p>
+                Every culture has its own unique way of expressing identity through clothing.
+                Explore traditional outfits, beautiful patterns and distinctive styles
+                from different regions around the world.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- World Style Gallery -->
+    <section class="world-styles-gallery section-padding">
+        <div class="container">
+
+            <!-- Gender Filter -->
+            <div class="world-styles-filter text-center">
+                <h3>Discover Traditional Outfits</h3>
+                <p>Choose a category to explore outfits for different styles.</p>
+
+                <div class="world-styles-gender-buttons">
+                    <button class="world-styles-gender-btn active" data-bs-gender="all">
+                        All
+                    </button>
+
+                    <button class="world-styles-gender-btn" data-bs-gender="women">
+                        Women
+                    </button>
+
+                    <button class="world-styles-gender-btn" data-bs-gender="men">
+                        Men
+                    </button>
+                </div>
+            </div>
+
+
+            <!-- Outfit Cards -->
+            <div class="row g-4" id="worldStylesGrid">
+
+                <!-- AFRICAN FASHION -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 world-styles-item" data-bs-gender="women">
+                    <div class="world-styles-card">
+                        <img src="../images/world-styles/african fashion/ethiopian habesha kemis.avif"
+                            alt="Traditional Ethiopian Habesha dress">
+                        <div class="world-styles-card-content">
+                            <span>African Fashion</span>
+                            <h4>Ethiopian Habesha</h4>
+                            <p>A traditional outfit known for its elegant white fabric and detailed woven borders.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-6 world-styles-item" data-bs-gender="women">
+                    <div class="world-styles-card">
+                        <img src="../images/world-styles/african fashion/ghanaian kente.jpg"
+                            alt="Traditional Ghanaian Kente clothing">
+                        <div class="world-styles-card-content">
+                            <span>African Fashion</span>
+                            <h4>Ghanaian Kente</h4>
+                            <p>A colourful traditional style featuring woven patterns with cultural significance.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-6 world-styles-item" data-bs-gender="women">
+                    <div class="world-styles-card">
+                        <img src="../images/world-styles/african fashion/west african ankara.webp"
+                            alt="West African Ankara outfit">
+                        <div class="world-styles-card-content">
+                            <span>African Fashion</span>
+                            <h4>West African Ankara</h4>
+                            <p>A vibrant style featuring colourful printed fabrics and bold patterns.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- EAST ASIAN FASHION -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 world-styles-item" data-bs-gender="men">
+                    <div class="world-styles-card">
+                        <img src="../images/world-styles/east asian fashion/chinese fashion (1).webp"
+                            alt="Traditional Chinese men's clothing">
+                        <div class="world-styles-card-content">
+                            <span>East Asian Fashion</span>
+                            <h4>Chinese Fashion Men</h4>
+                            <p>Traditional Chinese menswear featuring classic designs and elegant details.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-6 world-styles-item" data-bs-gender="women">
+                    <div class="world-styles-card">
+                        <img src="../images/world-styles/east asian fashion/chinese fashion (2).webp"
+                            alt="Traditional Chinese women's clothing">
+                        <div class="world-styles-card-content">
+                            <span>East Asian Fashion</span>
+                            <h4>Chinese Fashion Women</h4>
+                            <p>Traditional Chinese womenswear with graceful shapes and decorative details.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-6 world-styles-item" data-bs-gender="men">
+                    <div class="world-styles-card">
+                        <img src="../images/world-styles/east asian fashion/japanese fashion  (1).jpg"
+                            alt="Traditional Japanese men's clothing">
+                        <div class="world-styles-card-content">
+                            <span>East Asian Fashion</span>
+                            <h4>Japanese Fashion Men</h4>
+                            <p>Classic Japanese menswear inspired by traditional garments and simple designs.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-6 world-styles-item" data-bs-gender="women">
+                    <div class="world-styles-card">
+                        <img src="../images/world-styles/east asian fashion/japanese fashion  (2).webp"
+                            alt="Traditional Japanese women's clothing">
+                        <div class="world-styles-card-content">
+                            <span>East Asian Fashion</span>
+                            <h4>Japanese Fashion Women</h4>
+                            <p>Traditional Japanese womenswear known for its beautiful patterns and layered fabrics.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-6 world-styles-item" data-bs-gender="men">
+                    <div class="world-styles-card">
+                        <img src="../images/world-styles/east asian fashion/korean fashion (1).webp"
+                            alt="Traditional Korean men's clothing">
+                        <div class="world-styles-card-content">
+                            <span>East Asian Fashion</span>
+                            <h4>Korean Fashion Men</h4>
+                            <p>Traditional Korean menswear featuring comfortable shapes and balanced colours.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-6 world-styles-item" data-bs-gender="women">
+                    <div class="world-styles-card">
+                        <img src="../images/world-styles/east asian fashion/korean fashion (2).webp"
+                            alt="Traditional Korean women's clothing">
+                        <div class="world-styles-card-content">
+                            <span>East Asian Fashion</span>
+                            <h4>Korean Fashion Women</h4>
+                            <p>Traditional Korean womenswear featuring flowing lines and colourful designs.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- MIDDLE EASTERN FASHION -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 world-styles-item" data-bs-gender="women">
+                    <div class="world-styles-card">
+                        <img src="../images/world-styles/middle eastern fashion/trad arabian.webp"
+                            alt="Traditional Arabian women's clothing">
+                        <div class="world-styles-card-content">
+                            <span>Middle Eastern Fashion</span>
+                            <h4>Traditional Arabian Women</h4>
+                            <p>Traditional Arabian womenswear featuring modest silhouettes and elegant details.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-6 world-styles-item" data-bs-gender="women">
+                    <div class="world-styles-card">
+                        <img src="../images/world-styles/middle eastern fashion/trad kurdish.webp"
+                            alt="Traditional Kurdish women's clothing">
+                        <div class="world-styles-card-content">
+                            <span>Middle Eastern Fashion</span>
+                            <h4>Traditional Kurdish Women</h4>
+                            <p>A traditional style known for colourful fabrics, flowing dresses and decorative details.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-6 world-styles-item" data-bs-gender="men">
+                    <div class="world-styles-card">
+                        <img src="../images/world-styles/middle eastern fashion/turkish fashion.jpeg"
+                            alt="Traditional Turkish men's clothing">
+                        <div class="world-styles-card-content">
+                            <span>Middle Eastern Fashion</span>
+                            <h4>Turkish Fashion Men</h4>
+                            <p>Traditional Turkish menswear combining classic garments with distinctive regional
+                                details.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- SOUTH ASIAN FASHION -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 world-styles-item" data-bs-gender="men">
+                    <div class="world-styles-card">
+                        <img src="../images/world-styles/south asian fashion/indian fashion (1).jpeg"
+                            alt="Traditional Indian men's clothing">
+                        <div class="world-styles-card-content">
+                            <span>South Asian Fashion</span>
+                            <h4>Indian Fashion Men</h4>
+                            <p>Traditional Indian menswear featuring garments such as kurtas and sherwanis.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-6 world-styles-item" data-bs-gender="women">
+                    <div class="world-styles-card">
+                        <img src="../images/world-styles/south asian fashion/indian fashion (2).webp"
+                            alt="Traditional Indian women's clothing">
+                        <div class="world-styles-card-content">
+                            <span>South Asian Fashion</span>
+                            <h4>Indian Fashion Women</h4>
+                            <p>Traditional Indian womenswear featuring sarees, embroidered fabrics and rich patterns.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-6 world-styles-item" data-bs-gender="men">
+                    <div class="world-styles-card">
+                        <img src="../images/world-styles/south asian fashion/pakistani fashion (1).jpeg"
+                            alt="Traditional Pakistani men's clothing">
+                        <div class="world-styles-card-content">
+                            <span>South Asian Fashion</span>
+                            <h4>Pakistani Fashion Men</h4>
+                            <p>Traditional Pakistani menswear often featuring the shalwar kameez.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-6 world-styles-item" data-bs-gender="women">
+                    <div class="world-styles-card">
+                        <img src="../images/world-styles/south asian fashion/pakistani fashion (2).webp"
+                            alt="Traditional Pakistani women's clothing">
+                        <div class="world-styles-card-content">
+                            <span>South Asian Fashion</span>
+                            <h4>Pakistani Fashion Women</h4>
+                            <p>Traditional Pakistani womenswear featuring embroidered suits and flowing fabrics.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Pagination -->
+            <div class="world-styles-pagination text-center" id="worldStylesPagination"></div>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="row">
+
+
+                <!-- BRAND -->
+
+                <div class="col-lg-3 col-md-6 footer-column">
+
+                    <div class="footer-brand">
+
+                        <img src="../icon/icon.png" alt="Threadoria Logo">
+
+                        <h4>Threadoria Collective</h4>
+
+                    </div>
+
+                    <p>
+                        Discover inspiration, explore fashion and
+                        express your personal style with Threadoria.
+                    </p>
+
+                </div>
+
+
+                <!-- QUICK LINKS -->
+
+                <div class="col-lg-3 col-md-6 footer-links">
+
+                    <h4>Quick Links</h4>
+
+                    <a href="../index.html">Home</a>
+                    <a href="occasions.html">Occasions</a>
+                    <a href="season.html">Season</a>
+                    <a href="weather.html">Weather</a>
+                    <a href="styles.html">Style</a>
+                    <a href="world-styles.html">World Style</a>
+                    <a href="style-tips.html">Style Tips</a>
+                    <a href="../about.html">About</a>
+                    <a href="gallery.html">Gallery</a>
+
+                </div>
+
+
+                <!-- SUPPORT -->
+
+                <div class="col-lg-3 col-md-6 footer-links">
+
+                    <h4>Support</h4>
+
+                    <a href="../contact.html">Contact Us</a>
+
+                </div>
+
+
+                <!-- NEWSLETTER -->
+
+                <div class="col-lg-3 col-md-6 footer-column newsletter">
+
+                    <h4>Join Our Style Community</h4>
+
+                    <p>Subscribe to get outfit updates.</p>
+
+                    <form id="newsletterForm">
+
+                        <input type="email" id="newsletterEmail" placeholder="Your email address" required>
+
+                        <button type="submit">Subscribe</button>
+
+                    </form>
+
+                    <p id="newsletterMessage"></p>
+
+                </div>
+
+            </div>
+
+
+            <!-- COPYRIGHT -->
+
+            <div class="copyright text-center">
+
+                <p>&copy; 2026 Threadoria Collective. All rights reserved.</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Main JavaScript -->
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>

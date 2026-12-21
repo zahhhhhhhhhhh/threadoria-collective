@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Occasions | Threadoria Collective</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <div class="container-fluid header-container">
+
+            <a href="../index.html" class="logo d-flex align-items-center">
+
+                <img src="../icon/icon.png" alt="Threadoria Logo">
+
+                <div class="logo-text">
+                    <span class="brand-name">Threadoria</span>
+                    <span class="brand-tagline">Style has no borders</span>
+                </div>
+
+            </a>
+
+            <nav class="navbar navbar-expand-lg navbar-light p-0">
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+
+                    <ul class="navbar-nav">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="occasions.html">Occasions</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="season.html">Season</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="weather.html">Weather</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="styles.html">Style</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="world-styles.html">World Style</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="style-tips.html">Style Tips</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallery.html">Gallery</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../about.html">About</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="../contact.html">Contact</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+            </nav>
+
+            <!-- Search Bar -->
+            <div class="col-12 col-lg-3 order-2 order-lg-3">
+                <form class="search-box d-flex" id="searchForm">
+
+                    <input type="search" id="searchInput" class="form-control"
+                        placeholder="Search for styles, outfits..." aria-label="Search">
+
+                    <button type="submit" aria-label="Search">
+                        <i class="bi bi-search"></i>
+                    </button>
+
+                </form>
+
+            </div>
+        </div>
+
+    </header>
+
+
+    <!-- OCCASIONS BANNER -->
+    <section class="occasion-banner">
+
+        <div class="occasion-banner-content">
+
+            <span>FASHION FOR EVERY MOMENT</span>
+
+            <h1>Dress for Every Occasion</h1>
+
+            <p>
+                Discover outfit inspiration for every moment,
+                from everyday simplicity to unforgettable celebrations.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="occasion-intro section-padding">
+
+        <div class="container text-center">
+
+            <span class="section-label">FIND YOUR LOOK</span>
+
+            <h2>Style for Every Occasion</h2>
+
+            <p>
+                Every occasion deserves an outfit that reflects your
+                personal style. Explore different collections and
+                discover inspiration for your next outfit.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- OCCASION GALLERY -->
+    <section class="occasion-gallery">
+
+        <div class="container">
+
+            <!-- GENDER FILTER -->
+            <div class="occasion-filter text-center">
+
+                <h3>Explore the Collections</h3>
+
+                <p>Choose your preferred collection.</p>
+
+                <div class="gender-buttons">
+
+                    <button class="gender-btn active" data-bs-gender="all">
+                        All
+                    </button>
+
+                    <button class="gender-btn" data-bs-gender="women">
+                        Women
+                    </button>
+
+                    <button class="gender-btn" data-bs-gender="men">
+                        Men
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- OUTFIT CARDS -->
+            <div class="row" id="occasionGrid">
+
+
+                <!-- WORK COLLECTION -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="women">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/work/business meeting.webp" alt="Women's business meeting outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>WORK</span>
+
+                            <h4>Business Meeting</h4>
+
+                            <p>
+                                Elegant outfit inspiration for professional
+                                meetings and important business occasions.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="women">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/work/elegant office look.webp" alt="Women's elegant office outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>WORK</span>
+
+                            <h4>Elegant Office Look</h4>
+
+                            <p>
+                                Discover sophisticated outfit ideas for
+                                a polished and elegant office appearance.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="women">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/work/smart casual office look.webp"
+                            alt="Women's smart casual office outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>WORK</span>
+
+                            <h4>Smart Casual Office Look</h4>
+
+                            <p>
+                                Combine comfort and sophistication with
+                                smart casual outfits for the workplace.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="men">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/work/office chic.jpeg" alt="Men's office chic outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>WORK</span>
+
+                            <h4>Office Chic</h4>
+
+                            <p>
+                                Modern and refined outfit inspiration
+                                for a stylish professional look.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- CASUAL COLLECTION -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="women">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/casual/everyday outing.jpg" alt="Women's everyday outing outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>CASUAL</span>
+
+                            <h4>Everyday Outing</h4>
+
+                            <p>
+                                Easy and comfortable outfit ideas
+                                for casual weekday outings.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="women">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/casual/family gathering.webp"
+                            alt="Women's family gathering outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>CASUAL</span>
+
+                            <h4>Family gathering</h4>
+
+                            <p>
+                                Relaxed and stylish looks for spending
+                                quality time with family.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="women">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/casual/weekend brunch.webp" alt="Women's weekend brunch outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>CASUAL</span>
+
+                            <h4>Weekend Brunch</h4>
+
+                            <p>
+                                Fresh and effortless outfit inspiration
+                                for a relaxed weekend brunch.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- FORMAL COLLECTION -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="women">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/formal/gala evening.jpeg" alt="Women's gala evening outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>FORMAL</span>
+
+                            <h4>Gala Evening</h4>
+
+                            <p>
+                                Elegant and sophisticated outfit inspiration
+                                for glamorous evening events.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="women">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/formal/graduation ceremony.webp"
+                            alt="Women's graduation ceremony outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>FORMAL</span>
+
+                            <h4>Graduation Ceremony</h4>
+
+                            <p>
+                                Celebrate an important milestone with
+                                a graceful and polished look.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="men">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/formal/wedding guest.jpeg" alt="Men's wedding guest outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>FORMAL</span>
+
+                            <h4>Wedding Guest</h4>
+
+                            <p>
+                                Discover refined outfit ideas for attending
+                                a special wedding celebration.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PARTY COLLECTION -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="men">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/party/celebration event.jpeg" alt="Men's celebration event outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>PARTY</span>
+
+                            <h4>Celebration Event</h4>
+
+                            <p>
+                                Stylish outfit inspiration for birthdays
+                                and memorable celebrations.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="women">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/party/cocktail party.webp" alt="Women's cocktail party outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>PARTY</span>
+
+                            <h4>Cocktail Party</h4>
+
+                            <p>
+                                Explore chic and elegant looks for cocktail
+                                parties and social gatherings.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="women">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/party/night out.webp" alt="Women's night out outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>PARTY</span>
+
+                            <h4>Night Out</h4>
+
+                            <p>
+                                Contemporary outfit ideas for an evening
+                                out with friends.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TRAVEL COLLECTION -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="women">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/travel/airport look.webp" alt="Women's airport outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>TRAVEL</span>
+
+                            <h4>Airport Look</h4>
+
+                            <p>
+                                Comfortable and practical outfit inspiration
+                                for travelling in style.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="women">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/travel/beach gateway.webp" alt="Women's beach getaway outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>TRAVEL</span>
+
+                            <h4>Beach Getaway</h4>
+
+                            <p>
+                                Light and relaxed outfit ideas
+                                for a sunny beach escape.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="men">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/travel/city exploring.jpeg" alt="Men's city exploring outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>TRAVEL</span>
+
+                            <h4>City Exploring</h4>
+
+                            <p>
+                                Versatile and comfortable looks
+                                for exploring new cities.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="men">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/travel/road trip.jpeg" alt="Men's road trip outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>TRAVEL</span>
+
+                            <h4>Road Trip</h4>
+
+                            <p>
+                                Casual and practical outfit inspiration
+                                for long road trips.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- DATE COLLECTION -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="women">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/date/date night.jpg" alt="Women's date night outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>DATE</span>
+
+                            <h4>Date Night</h4>
+
+                            <p>
+                                Discover elegant and charming outfit
+                                ideas for a special date night.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="men">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/date/beach date.jpeg" alt="Men's beach date outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>DATE</span>
+
+                            <h4>Beach Date</h4>
+
+                            <p>
+                                Relaxed and stylish outfit inspiration
+                                for a seaside date.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 occasion-item" data-bs-gender="men">
+
+                    <div class="occasion-card">
+
+                        <img src="../images/occasion/date/picnic date.jpeg" alt="Men's picnic date outfit">
+
+                        <div class="occasion-card-content">
+
+                            <span>DATE</span>
+
+                            <h4>Picnic Date</h4>
+
+                            <p>
+                                Comfortable and casual looks
+                                for a lovely outdoor picnic date.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PAGINATION -->
+
+            <div class="occasion-pagination text-center">
+
+                <button id="previousPage" class="page-btn">
+                    <i class="bi bi-chevron-left"></i>
+                </button>
+
+                <button class="page-number active" data-bs-page="1">1</button>
+
+                <button class="page-number" data-bs-page="2">2</button>
+
+                <button class="page-number" data-bs-page="3">3</button>
+
+                <button id="nextPage" class="page-btn">
+                    <i class="bi bi-chevron-right"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="row">
+
+
+                <!-- BRAND -->
+
+                <div class="col-lg-3 col-md-6 footer-column">
+
+                    <div class="footer-brand">
+
+                        <img src="../icon/icon.png" alt="Threadoria Logo">
+
+                        <h4>Threadoria Collective</h4>
+
+                    </div>
+
+                    <p>
+                        Discover inspiration, explore fashion and
+                        express your personal style with Threadoria.
+                    </p>
+
+                </div>
+
+
+                <!-- QUICK LINKS -->
+
+                <div class="col-lg-3 col-md-6 footer-links">
+
+                    <h4>Quick Links</h4>
+
+
+                    <a href="../index.html">Home</a>
+                    <a href="occasions.html">Occasions</a>
+                    <a href="season.html">Season</a>
+                    <a href="weather.html">Weather</a>
+                    <a href="styles.html">Style</a>
+                    <a href="world-styles.html">World Style</a>
+                    <a href="style-tips.html">Style Tips</a>
+                    <a href="../about.html">About</a>
+                    <a href="gallery.html">Gallery</a>
+
+                </div>
+
+
+                <!-- SUPPORT -->
+
+                <div class="col-lg-3 col-md-6 footer-links">
+
+                    <h4>Support</h4>
+
+                    <a href="../contact.html">Contact Us</a>
+
+                </div>
+
+
+                <!-- NEWSLETTER -->
+
+                <div class="col-lg-3 col-md-6 footer-column newsletter">
+
+                    <h4>Join Our Style Community</h4>
+
+                    <p>Subscribe to get outfit updates.</p>
+
+                    <form id="newsletterForm">
+
+                        <input type="email" id="newsletterEmail" placeholder="Your email address" required>
+
+                        <button type="submit">Subscribe</button>
+
+                    </form>
+
+                    <p id="newsletterMessage"></p>
+
+                </div>
+
+            </div>
+
+
+            <!-- COPYRIGHT -->
+
+            <div class="copyright text-center">
+
+                <p>&copy; 2026 Threadoria Collective. All rights reserved.</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- JAVASCRIPT -->
+    <!--Bootstrap JavaScript-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!--Custom JavaScript-->
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>
