@@ -1461,8 +1461,8 @@ const outfitData = {
 
     // BOHEMIAN STYLE
 
-    "boho-everyday": {
-        title: "Boho Everyday",
+    "boho-everyday-look": {
+        title: "Boho Everyday Look",
         category: "BOHEMIAN",
         image: "../images/styles/bohemian/boho everyday.webp",
         description: "A relaxed everyday outfit inspired by bohemian fashion. It combines flowing silhouettes, natural textures and earthy colours for a comfortable and expressive appearance.",
@@ -1484,8 +1484,8 @@ const outfitData = {
         ]
     },
 
-    "boho-festival": {
-        title: "Boho Festival",
+    "boho-festivals": {
+        title: "Boho Festivals",
         category: "BOHEMIAN",
         image: "../images/styles/bohemian/boho festival.webp",
         description: "A festival-inspired outfit that combines expressive patterns, relaxed clothing and distinctive accessories. It captures the creative and carefree character of bohemian fashion.",
