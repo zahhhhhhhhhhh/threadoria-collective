@@ -57,9 +57,21 @@ if (searchForm) {
 
         // Check whether the searched page exists
 
-        if (pages[searchValue]) {
+               let match = pages[searchValue];
 
-            window.location.href = pages[searchValue];
+        if (!match) {
+
+            const partName = Object.keys(pages).find(function (name) {
+                return name.includes(searchValue);
+            });
+
+            match = pages[partName];
+
+        }
+
+        if (match) {
+
+            window.location.href = match;
 
         } else {
 
@@ -788,7 +800,7 @@ const lightboxNext = document.getElementById('lightboxNext');
 
 let currentImageIndex = 0;
 
-
+if (galleryLightbox) {
 // OPEN LIGHTBOX
 
 galleryImages.forEach(function (image, index) {
@@ -857,6 +869,7 @@ galleryLightbox.addEventListener('click', function (event) {
     }
 
 });
+}
 
 // GALLERY AUDIO PLAYER
 
